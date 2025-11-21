@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="220" viewBox="0 0 800 220" role="img" aria-label="Logo Futuro 60 mais">
+  <defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0%" stop-color="#009688"/><stop offset="100%" stop-color="#0B3D91"/></linearGradient></defs>
+  <g transform="translate(12,12)">
+    <circle cx="88" cy="88" r="80" fill="url(#g1)"/>
+    <path d="M56 88 C64 68, 112 68, 120 88 C112 108, 64 108, 56 88 Z" fill="#FFD54F" opacity="0.95"/>
+    <text x="200" y="88" font-family="Poppins, Arial, sans-serif" font-size="56" fill="#0B3D91" font-weight="700">Futuro</text>
+    <text x="200" y="140" font-family="Open Sans, Arial, sans-serif" font-size="28" fill="#16202A">60+ — Inclusão e Aprendizado</text>
+  </g>
+</svg>

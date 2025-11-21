@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>O Futuro do Trabalho — 60+</title>
+  <meta name="description" content="Recursos, cursos e conexões para pessoas idosas que desejam se atualizar profissionalmente." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+  <header class="site-header" role="banner">
+    <nav class="navbar navbar-expand-lg" aria-label="Navegação principal">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img src="img/logo.svg" alt="Logo Futuro 60 mais" class="navbar-logo" />
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Abrir menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#sobre" aria-current="page">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link" href="#recursos">Recursos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#comunidade">Comunidade</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            <li class="nav-item ms-lg-3">
+              <button class="btn btn-sm btn-outline-secondary theme-toggle" type="button" aria-pressed="false" aria-label="Ativar modo escuro">
+                🌙 <span class="d-none d-md-inline">Modo escuro</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="container py-4" role="main" tabindex="-1">
+    <section class="hero reveal-on-scroll d-flex align-items-center gap-3" aria-labelledby="hero-title">
+      <div class="hero-content flex-grow-1">
+        <h1 id="hero-title" class="hero-title text-primary">O Futuro do Trabalho já é para todos</h1>
+        <p class="hero-lead">Recursos práticos para pessoas idosas se atualizarem profissionalmente — com respeito e acessibilidade.</p>
+        <p>
+          <a class="btn btn-primary btn-lg me-2" href="#recursos">Ver recursos</a>
+          <a class="btn btn-outline-success btn-lg" href="#comunidade">Entrar na comunidade</a>
+        </p>
+      </div>
+      <img src="img/mockup.png" alt="Mockup responsivo representando mobile, desktop e tablet" class="img-fluid d-none d-md-block" width="320" />
+    </section>
+
+    <section id="sobre" class="mt-5" aria-labelledby="sobre-title">
+      <h2 id="sobre-title">Por que este projeto?</h2>
+      <p>Com a transformação do trabalho, pessoas idosas trazem experiência e confiabilidade. Apoiando com aprendizagem adequada, elas podem reencontrar oportunidades.</p>
+    </section>
+
+    <section id="recursos" class="mt-4" aria-labelledby="recursos-title">
+      <h2 id="recursos-title">Recursos e soluções</h2>
+      <div class="row row-cols-1 row-cols-md-2 g-3">
+        <article class="col">
+          <div class="card h-100 border-0 shadow-sm card-elevated reveal-on-scroll">
+            <div class="card-body">
+              <h3 class="card-title">Cursos passo-a-passo</h3>
+              <p class="card-text">Conteúdos curtos com legendas e exercícios práticos.</p>
+            </div>
+          </div>
+        </article>
+        <article class="col">
+          <div class="card h-100 border-0 shadow-sm card-elevated reveal-on-scroll">
+            <div class="card-body">
+              <h3 class="card-title">Apoio presencial</h3>
+              <p class="card-text">Oficinas em espaços comunitários com instrutores treinados.</p>
+            </div>
+          </div>
+        </article>
+        <article class="col">
+          <div class="card h-100 border-0 shadow-sm card-elevated reveal-on-scroll">
+            <div class="card-body">
+              <h3 class="card-title">Mentoria e rede</h3>
+              <p class="card-text">Conexão com voluntários e oportunidades de microtrabalho.</p>
+            </div>
+          </div>
+        </article>
+        <article class="col">
+          <div class="card h-100 border-0 shadow-sm card-elevated reveal-on-scroll">
+            <div class="card-body">
+              <h3 class="card-title">Ferramentas acessíveis</h3>
+              <p class="card-text">Guias com fonte grande e imagens explicativas.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="comunidade" class="mt-4" aria-labelledby="comu-title">
+      <h2 id="comu-title">Como se conectar</h2>
+      <p>Participe de encontros e grupos de estudo. Preencha o formulário para receber notícias.</p>
+      <form id="signup" class="row g-3 needs-validation" novalidate>
+          <p id="signup-helper" class="form-text">Campos marcados com * são obrigatórios.</p>
+          <div id="formStatus" class="visually-hidden" aria-live="polite"></div>
+        <div class="col-md-6">
+          <label for="nome" class="form-label">Nome <span aria-hidden="true">*</span></label>
+          <input id="nome" name="nome" type="text" class="form-control" required aria-required="true" autocomplete="name">
+          <div class="invalid-feedback">Por favor, informe seu nome.</div>
+        </div>
+        <div class="col-md-6">
+          <label for="email" class="form-label">E-mail <span aria-hidden="true">*</span></label>
+          <input id="email" name="email" type="email" class="form-control" required aria-required="true" autocomplete="email">
+          <div class="invalid-feedback">Informe um e-mail válido.</div>
+        </div>
+        <div class="col-12">
+          <label for="cidade" class="form-label">Cidade</label>
+          <input id="cidade" name="cidade" type="text" class="form-control">
+        </div>
+        <div class="col-12">
+          <label for="mensagem" class="form-label">Mensagem (opcional)</label>
+          <textarea id="mensagem" name="mensagem" class="form-control" rows="4"></textarea>
+        </div>
+        <div class="col-12">
+          <button id="submitBtn" class="btn btn-warning btn-lg" type="submit">Quero participar</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="testimonials mt-4" aria-labelledby="test-title">
+      <h2 id="test-title">Histórias reais</h2>
+      <blockquote class="blockquote bg-white p-3 rounded">
+        <p class="mb-0">"A oficina me deu confiança para oferecer serviços de consultoria local." — Maria, 67 anos</p>
+      </blockquote>
+    </section>
+
+  </main>
+
+  <button id="toTop" class="btn btn-primary back-to-top" aria-label="Voltar ao topo">↑</button>
+
+  <footer id="contato" class="site-footer bg-dark text-white py-3" role="contentinfo">
+    <div class="container">
+      <p><strong>Contato:</strong> <a href="mailto:contato@futuro60mais.org" class="text-white">contato@futuro60mais.org</a></p>
+      <p class="mb-0">Global Solution 1º Semestre - foco em acessibilidade e inclusão.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
